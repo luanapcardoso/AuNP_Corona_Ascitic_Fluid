@@ -9,6 +9,33 @@ The analytical workflows integrate high-content microscopy, single-cell morpholo
 
 The repository is organized into twelve complementary analytical modules, covering experimental data processing, morphological characterization, concentration-dependent cellular responses, protein corona composition, and statistical analysis.
 
+## Computational Environment and Installation
+
+The notebooks are designed for Python execution within a dedicated Conda environment named `aunp_analysis`.
+
+The environment configuration, including package dependencies and versions, can be provided through the `environment.yml` file.
+
+### Installation
+
+To recreate the environment, clone this repository and execute:
+
+```bash
+conda env create -f environment.yml
+conda activate aunp_analysis
+```
+
+### Running the Notebooks
+
+Open JupyterLab:
+
+```bash
+jupyter lab
+```
+
+Select the `aunp_analysis` Python environment as the notebook kernel.
+
+**Note:** Some dependencies may require platform-specific adjustments. Input and output paths must be configured according to the local organization of the experimental datasets.
+
 ## Experimental Design
 
 ### Cellular Morphological Profiling
